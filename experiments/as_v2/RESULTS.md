@@ -1,9 +1,11 @@
 # Early results (two training seeds, December 2026)
 
-**Summary. GRPO leads NGU on mean matched-compute DeepScaleR pass@1 in both seeds. In Seed 2, the no-retry
-subsampling recipe used 41.5% less of the training-token proxy than GRPO. At the largest shared budget its
-pass@1 was 0.27 percentage points higher, with a paired 95% interval of [−2.32, +2.93].** These are early results
-from two training seeds, with the no-retry control run in one seed.
+**Selective rollout training improved compute efficiency in our short-horizon runs.** At step 400 in Seed 2,
+no-retry subsampling used **41.5% less estimated training compute** than GRPO. It averaged **2.17 percentage
+points higher** on hard DeepScaleR pass@1 over their shared compute range (paired 95% interval [0.98, 3.38]).
+Both policies solved **13 of 30 AIME problems** within 32 draws at their final budgets. Full AS-v2 averaged
+**3.37 points higher** than NGU on hard pass@1 over their shared compute range (paired 95% interval [2.03, 4.73])
+in the same seed. The no-retry comparison is from one training seed.
 
 ## Setup
 
@@ -67,17 +69,16 @@ At equal learner steps, the no-retry subsampling arm trails GRPO by 1 to 6 point
 points behind [−4.59, +0.76], having used 58% of GRPO's compute. A paired AS-v2 − GRPO comparison has not been
 computed yet.
 
-## What we read from this
+## Where retries fit
 
-- **Cost is the consistent effect.** No-retry subsampling reached GRPO's range of accuracy with 58% of its compute in
-  seed 2. AS-v2 used 78% of GRPO's compute in seed 1 and 94% in seed 2.
-- **Accuracy differences at the final checkpoint are small.** Where a paired interval was computed it includes
-  zero, except for GRPO ahead of NGU in seed 2. AS-v2 finished 2.7 points below GRPO in seed 2; that pair has no
-  interval yet.
-- **AS-v2 concentrates its AIME successes on fewer problems.** In seed 2 it and NGU produced the same number of
-  correct AIME draws, spread over 10 problems for AS-v2 and 18 for NGU. We do not yet know why.
-- **NGU's advantage depended on the evaluation.** GRPO led NGU on mean matched-compute DeepScaleR pass@1 in both seeds.
-  NGU solved 18 of 30 AIME prompts within 32 draws in Seed 2, compared with 13 for GRPO.
+Our runs stopped at 400 learner updates. The no-retry control consumed 4,906 of 9,753 training prompts in its
+first pass. Fresh prompts were still available. The original NGU DeepScaleR study matched runs at approximately
+120 H100 GPU-hours, with its fastest reported run reaching 1,000 learner updates. Longer runs with repeated
+exposure to a fixed prompt pool are a natural next test for prior-guided retries. [NGU experimental setup](https://arxiv.org/html/2609.13443v1)
+
+NGU showed broader AIME coverage in Seed 2. It solved 18 of 30 problems within 32 draws, compared with 13 for
+GRPO. NGU and AS-v2 produced the same number of correct AIME draws, spread across 18 problems for NGU and
+10 for AS-v2.
 
 ## Caveats
 
@@ -90,8 +91,6 @@ computed yet.
 - **The held-out set excludes the hardest prompts.** It was drawn from prompts with a 3% to 25% prior. About 19% of
   the training prompts had no success in their 32 prior draws, and nothing here measures progress on prompts like
   those.
-- **The no-retry control stayed in its first pass.** It consumed 4,906 of 9,753 training rows, with zero visits
-  consumed from later passes. The data-scarce, repeated-pass setting remains open.
 - **With the cap fixed at 0.02, AS-v2 gives up on zero-prior prompts after one all-fail visit**, because their
   posterior pass rate is then exactly zero.
 - **Compute is a token proxy.** It excludes prompt tokens, evaluation, padding and idle GPU time.

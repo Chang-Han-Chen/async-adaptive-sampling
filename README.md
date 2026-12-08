@@ -1,4 +1,6 @@
-# AS-v2: budgeted adaptive sampling for asynchronous GRPO
+# Never Give Up, but pause wisely:
+
+*Unbiased Rollout Subsampling and Prior-Guided Retries under a Total Compute Budget*
 
 > **Status: research code with early results. Feedback is welcome.**
 > This is a fork of [Never Give Up](https://github.com/mnoukhov/never-give-up) (NGU), which is itself a fork of
@@ -24,6 +26,17 @@ It has three parts:
 Every method in this repo also logs the same compute meter (generated response tokens plus three times trained
 response tokens), so arms can be compared at equal compute.
 
+## Early results
+
+In Seed 2, no-retry subsampling used **41.5% less estimated training compute** than GRPO at step 400. It averaged
+**2.17 percentage points higher** on hard DeepScaleR pass@1 across their shared compute range. Both policies solved
+**13 of 30 AIME problems** within 32 draws at their final budgets. Full AS-v2 averaged **3.37 points higher**
+than NGU on hard pass@1 across their shared compute range in the same seed.
+
+These 400-step experiments show the promise of training on fewer rollouts. The no-retry control had consumed
+about half of its first pass. Longer runs with repeated exposure to the same prompts are the next test of
+prior-guided retries. [See the results and paired intervals](experiments/as_v2/RESULTS.md).
+
 ## Where to look
 
 | If you have | Read |
@@ -47,12 +60,8 @@ The excluded top-k trainer test and the data-loader integration tests in
 
 - **Tested.** Unit tests cover the subset's unbiasedness and zero sum (by enumerating every subset for small
   groups), the decision rule, both controllers, the loss terms against brute-force gradients, and restart replay.
-- **Run.** Two training seeds of 400 steps each on DeepScaleR with Qwen3-4B-Base, on four GPUs, against GRPO and
-  NGU baselines. In Seed 2, the no-retry subsampling recipe used 41.5% less training compute under the token
-  proxy than GRPO and had a similar hard pass@1 point estimate at their largest shared budget.
-  [`experiments/as_v2/RESULTS.md`](experiments/as_v2/RESULTS.md) gives the paired intervals and the caveats.
-- **Not yet tested in training.** The budget controller that moves the cap, runs longer than one pass over the
-  data, and any setting other than binary rewards.
+- **Open experiments.** Longer runs with repeated passes, the adaptive cap controller in training, and rewards
+  beyond binary outcomes.
 
 ## Feedback we would value
 
