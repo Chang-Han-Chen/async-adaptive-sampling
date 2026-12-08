@@ -1,11 +1,15 @@
 # Early results (two training seeds, December 2026)
 
-**Selective rollout training improved compute efficiency in our short-horizon runs.** At step 400 in Seed 2,
-no-retry subsampling used **41.5% less estimated training compute** than GRPO. It averaged **2.17 percentage
-points higher** on hard DeepScaleR pass@1 over their shared compute range (paired 95% interval [0.98, 3.38]).
-Both policies solved **13 of 30 AIME problems** within 32 draws at their final budgets. Full AS-v2 averaged
-**3.37 points higher** than NGU on hard pass@1 over their shared compute range (paired 95% interval [2.03, 4.73])
-in the same seed. The no-retry comparison is from one training seed.
+In Seed 2, no-retry subsampling averaged **2.17 percentage points above GRPO** on held-out DeepScaleR pass@1
+across their shared range of estimated compute budgets (paired 95% interval [+0.98, +3.38]). At the largest
+shared budget, the difference was +0.27 points [−2.32, +2.93]. At step 400, subsampling used **41.5% less
+estimated training compute** and scored 1.97 points below GRPO [−4.59, +0.76]. The no-retry arm was run in
+Seed 2 only.
+
+Full AS-v2 averaged 3.37 points above NGU across their shared compute range in Seed 2 [+2.03, +4.73] and
+finished 2.7 points below GRPO at step 400. On AIME 2025, the final checkpoints solved 13 of 30 problems each
+for no-retry subsampling and GRPO, 10 for full AS-v2, and 18 for NGU, with 32 draws per problem. Full AS-v2
+and NGU produced the same total number of correct AIME draws.
 
 ## Setup
 
@@ -75,10 +79,6 @@ Our runs stopped at 400 learner updates. The no-retry control consumed 4,906 of 
 first pass. Fresh prompts were still available. The original NGU DeepScaleR study matched runs at approximately
 120 H100 GPU-hours, with its fastest reported run reaching 1,000 learner updates. Longer runs with repeated
 exposure to a fixed prompt pool are a natural next test for prior-guided retries. [NGU experimental setup](https://arxiv.org/html/2609.13443v1)
-
-NGU showed broader AIME coverage in Seed 2. It solved 18 of 30 problems within 32 draws, compared with 13 for
-GRPO. NGU and AS-v2 produced the same number of correct AIME draws, spread across 18 problems for NGU and
-10 for AS-v2.
 
 ## Caveats
 

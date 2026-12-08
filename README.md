@@ -7,8 +7,8 @@
 > AI2's [open-instruct](https://github.com/allenai/open-instruct). The upstream NGU README is kept unchanged
 > [further down](#learning-to-solve-hard-problems-in-rl-for-llms-by-never-giving-up).
 
-AS-v2 is a sampling rule for RL fine-tuning of language models on pass/fail rewards. It decides which prompts to
-sample again and which rollouts to train on, under a compute budget that counts both generation and training.
+Our method, **AS-v2**, is a sampling rule for RL fine-tuning of language models on pass/fail rewards. It decides
+which prompts to sample again and which rollouts to train on under a budget that counts both generation and training.
 It has three parts:
 
 1. **An unbiased training subset.** For binary rewards, a group's leave-one-out gradient is a contrast: the mean
@@ -28,10 +28,14 @@ response tokens), so arms can be compared at equal compute.
 
 ## Early results
 
-In Seed 2, no-retry subsampling used **41.5% less estimated training compute** than GRPO at step 400. It averaged
-**2.17 percentage points higher** on hard DeepScaleR pass@1 across their shared compute range. Both policies solved
-**13 of 30 AIME problems** within 32 draws at their final budgets. Full AS-v2 averaged **3.37 points higher**
-than NGU on hard pass@1 across their shared compute range in the same seed.
+In Seed 2, no-retry subsampling averaged **2.17 percentage points above GRPO** on held-out DeepScaleR pass@1
+across their shared range of estimated compute budgets (paired 95% interval [+0.98, +3.38]). At the largest
+shared budget, the difference was +0.27 points [−2.32, +2.93]. At step 400, subsampling used **41.5% less
+estimated training compute** and scored 41.45% versus GRPO's 43.41%.
+
+In the same seed, full AS-v2 averaged 3.37 points above NGU across their shared compute range and finished
+2.7 points below GRPO at step 400. On AIME 2025, the final checkpoints solved 13 of 30 problems each for
+no-retry subsampling and GRPO, 10 for full AS-v2, and 18 for NGU, with 32 draws per problem.
 
 These 400-step experiments show the promise of training on fewer rollouts. The no-retry control had consumed
 about half of its first pass. Longer runs with repeated exposure to the same prompts are the next test of
