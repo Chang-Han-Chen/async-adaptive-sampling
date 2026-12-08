@@ -1,0 +1,181 @@
+{
+  "source_dataset": "mnoukhov/deepscaler-10k-qwen3-4b-base-32samples-quartiles",
+  "source_revision": "c311cf2905cb2ccdb9d3a91f234992d29002b0ad",
+  "ordered_source_rows_sha256": "de97429c71c5ae9331dbe4d7f2c98e2eed2d27bc78654b5d5aa7fe7c9999c325",
+  "as_vm_prompt_audit_sha256": "0276ce156dab3a1d3c88401f3cd39cc5b3955d36736fdc6935cad00220ef1fc8",
+  "as_vm_cohort_manifest_sha256": "e60da569e4a07844e02557ac426c739c5336a6428e54787287cdb8273818d748",
+  "heldout_prompt_ids_sha256": "9303177e16e5b9b43a04f8c739ac828b97de8735d9b71c8175e1bde1dabb9875",
+  "changes": [
+    {
+      "before": {
+        "problem": "Solve the equations:  \n(1) $(x-3)^2+2x(x-3)=0$  \n(2) $x^2-4x+1=0$.",
+        "reference": "2-\\sqrt{3}"
+      },
+      "after": {
+        "problem": "Solve the equations:  \n(1) $(x-3)^2+2x(x-3)=0$  \n(2) $x^2-4x+1=0$.\n\nExplain both equations, then box only the smaller solution of equation (2)."
+      },
+      "reason": "The original asks for four solutions in two equations but the scalar gold is only the smaller root of the second equation. The second roots are 2 ± sqrt(3)."
+    },
+    {
+      "before": {
+        "problem": "Find the value of \\(\\log _{2}\\left[2^{3} 4^{4} 8^{5} \\cdots\\left(2^{20}\\right)^{22}\\right]\\). \nChoose one of the following options:\n(a) 3290\n(b) 3500\n(c) 3710\n(d) 4172",
+        "reference": "5950"
+      },
+      "after": {
+        "reference": "3290"
+      },
+      "reason": "The stated product has exponent sum Σ[n(n+2), n=1..20]=2870+420=3290. The old gold 5950 is not even a listed option. The correct numerical value was marked wrong in archived GRPO-16 draws."
+    },
+    {
+      "before": {
+        "problem": "Find the maximum and minimum values of the function $f(x)=1+x-x^{2}$ in the interval $[-2,4]$.",
+        "reference": "-11"
+      },
+      "after": {
+        "problem": "Find the maximum and minimum values of the function $f(x)=1+x-x^{2}$ in the interval $[-2,4]$.\n\nState both extrema in your reasoning, but box only the minimum value."
+      },
+      "reason": "The quadratic has maximum 5/4 and minimum -11. The archived reward only accepts the minimum and rejected correct pairs of extrema."
+    },
+    {
+      "before": {
+        "problem": "Given $f(x)=9^{x}-2×3^{x}+4$, where $x\\in\\[-1,2\\]$:\n1. Let $t=3^{x}$, with $x\\in\\[-1,2\\}$, find the maximum and minimum values of $t$.\n2. Find the maximum and minimum values of $f(x)$.",
+        "reference": "67"
+      },
+      "after": {
+        "problem": "Let $f(x)=9^x-2\\cdot 3^x+4$ for $x\\in[-1,2]$. Introduce $t=3^x$, determine the range of $t$, and find the minimum and maximum of $f(x)$. Box only the maximum of $f(x)$."
+      },
+      "reason": "The gold 67 is the maximum of f, not either t endpoint or the minimum of f. Rewrites the unclosed interval notation and makes the original scalar reward target explicit."
+    },
+    {
+      "before": {
+        "problem": "The sum of the absolute values of the terms of a finite arithmetic progression is 100. If all its terms are increased by 1 or all its terms are increased by 2, the sum of the absolute values of the terms of the resulting progression will also be 100. What values can the quantity $n^{2} d$ take under these conditions, where $d$ is the common difference of the progression and $n$ is the number of its terms?",
+        "reference": "400"
+      },
+      "after": {
+        "problem": "The sum of the absolute values of the terms of a finite arithmetic progression is 100. If all its terms are increased by 1 or all its terms are increased by 2, the sum of the absolute values of the terms of the resulting progression will also be 100. What value does $n^{2}|d|$ take under these conditions, where $d$ is the common difference of the progression and $n$ is the number of its terms?"
+      },
+      "reason": "The progression can be reversed, so its signed common difference may yield either +400 or -400. Equality of the three absolute sums forces evenly many terms on both sides of zero and (n/2)^2 times |d| = 100."
+    },
+    {
+      "before": {
+        "problem": "The diagram shows a right-angled triangle \\( ACD \\) with a point \\( B \\) on the side \\( AC \\). The sides of triangle \\( ABD \\) have lengths 3, 7, and 8. What is the area of triangle \\( BCD \\)?",
+        "reference": "2\\sqrt{3}"
+      },
+      "after": {
+        "problem": "Triangle $ACD$ is right-angled at $C$. Point $B$ lies between $A$ and $C$. The lengths are $AB=3$, $BD=7$, and $AD=8$. Find the area of triangle $BCD$."
+      },
+      "reason": "The archived wording omits the right-angle location and the mapping of the three side lengths. Both are shown in the original UKMT Hamilton 2016 H4 figure."
+    },
+    {
+      "before": {
+        "problem": "Quadrilateral  $ALEX,$  pictured below (but not necessarily to scale!)\ncan be inscribed in a circle; with  $\\angle LAX = 20^{\\circ}$  and  $\\angle AXE = 100^{\\circ}:$",
+        "reference": "80"
+      },
+      "after": {
+        "problem": "Quadrilateral $ALEX$ is cyclic, with $\\angle LAX=20^\\circ$ and $\\angle AXE=100^\\circ$. Extend the segments $AX$ past $X$ and $LE$ past $E$ until the two rays intersect at $D$. Determine the measure of $\\angle EDX$ in degrees."
+      },
+      "reason": "The frozen prompt stops at a colon because the diagram and question were omitted. The primary HMMT Geometry 1998 Q1 supplies the collinearities and requests angle EDX."
+    },
+    {
+      "before": {
+        "problem": "The diagram shows an arc \\( PQ \\) of a circle with center \\( O \\) and radius 8. Angle \\( QOP \\) is a right angle, the point \\( M \\) is the midpoint of \\( OP \\), and \\( N \\) lies on the arc \\( PQ \\) so that \\( MN \\) is perpendicular to \\( OP \\). Which of the following is closest to the length of the perimeter of triangle \\( PNM \\)?",
+        "reference": "19"
+      },
+      "after": {
+        "problem": "A circle has center $O$ and radius 8. The minor arc $PQ$ satisfies $\\angle QOP=90^\\circ$. Let $M$ be the midpoint of $OP$, and take $N$ on the arc so that $MN\\perp OP$. Determine the perimeter of triangle $PNM$, rounded to the nearest integer."
+      },
+      "reason": "The original asks which option is closest but supplies no options. The stated geometry determines exact perimeter 12+4 sqrt(3), whose nearest integer is the existing gold 19."
+    },
+    {
+      "before": {
+        "problem": "What is the total volume and the total surface area in square feet of three cubic boxes if their edge lengths are 3 feet, 5 feet, and 6 feet, respectively?",
+        "reference": "420"
+      },
+      "after": {
+        "problem": "Three cubes have edge lengths 3 feet, 5 feet, and 6 feet. What is their total surface area in square feet? Box only the numerical value, without units."
+      },
+      "reason": "The original asks for the volume and surface area of three cubes. The scalar gold is the 420 square feet of area only (not the 368 cubic feet of volume); archived correct combined answers were rejected."
+    },
+    {
+      "before": {
+        "problem": "The minimum and maximum values of the function $f(x)=\\cos 2x+\\sin x+1$ are $\\_\\_\\_\\_\\_\\_$ and $\\_\\_\\_\\_\\_\\_$, respectively.",
+        "reference": "\\frac{17}{8}"
+      },
+      "after": {
+        "problem": "Determine the minimum and maximum of $f(x)=\\cos(2x)+\\sin x+1$ for real $x$. State both in the reasoning and box only the maximum."
+      },
+      "reason": "The stated expression has minimum -1 and maximum 17/8. The scalar gold is only the maximum."
+    },
+    {
+      "before": {
+        "problem": "Given that $\\sin\\alpha + \\sin\\beta = \\frac{1}{3}$, find the maximum and minimum values of $y = \\sin\\beta - \\cos^2\\alpha$.",
+        "reference": "-\\frac{11}{12}"
+      },
+      "after": {
+        "problem": "Given that $\\sin\\alpha + \\sin\\beta = \\frac{1}{3}$, find the maximum and minimum values of $y = \\sin\\beta - \\cos^2\\alpha$.\n\nState both extrema in your reasoning, but box only the minimum value."
+      },
+      "reason": "Letting t=sin α gives y=t²-t-2/3. The gold -11/12 is the minimum, not both extremes."
+    },
+    {
+      "before": {
+        "problem": "The maximum and minimum values of the function $y=2x^3-3x^2-12x+5$ in the interval $[0,3]$ are respectively what are the values?",
+        "reference": "-15"
+      },
+      "after": {
+        "problem": "The maximum and minimum values of the function $y=2x^3-3x^2-12x+5$ in the interval $[0,3]$ are respectively what are the values?\n\nState both extrema in your reasoning, but box only the minimum value."
+      },
+      "reason": "The cubic's maximum is 5 and its minimum is -15; archived correct pairs of extrema were rejected by the minimum-only scalar grader."
+    },
+    {
+      "before": {
+        "problem": "650 students were surveyed about their pasta preferences. The choices were lasagna, manicotti, ravioli and spaghetti. The results of the survey are displayed in the bar graph. What is the ratio of the number of students who preferred spaghetti to the number of students who preferred manicotti?",
+        "reference": "\\frac{5}{2}"
+      },
+      "after": {
+        "problem": "A survey of 650 students had 150 choose lasagna, 100 choose manicotti, 150 choose ravioli, and 250 choose spaghetti. What is the ratio of the spaghetti count to the manicotti count? Give the ratio as a simplified fraction."
+      },
+      "reason": "The source is AMC 8 2007 Q2. Archived text dropped the graph; its four bar heights are 150, 100, 150, and 250 in prompt order."
+    },
+    {
+      "before": {
+        "problem": "Observe the table below:  \n1,  \n2,3  \n4,5,6,7  \n8,9,10,11,12,13,14,15,  \n...  \nQuestion: (1) What is the last number of the $n$th row in this table?  \n(2) What is the sum of all numbers in the $n$th row?  \n(3) Which row and position is the number 2008?",
+        "reference": "985"
+      },
+      "after": {
+        "problem": "Observe the table below:  \n1,  \n2,3  \n4,5,6,7  \n8,9,10,11,12,13,14,15,  \n...  \nQuestion: (1) What is the last number of the $n$th row in this table?  \n(2) What is the sum of all numbers in the $n$th row?  \n(3) Which row and position is the number 2008?\n\nExplain all three parts, but box only the position within the row requested in part (3)."
+      },
+      "reason": "The scalar gold is the column position 985, not the requested row (11) or the expressions in parts (1) and (2)."
+    },
+    {
+      "before": {
+        "problem": "A clock currently shows the time  $10:10$ . The obtuse angle between the hands measures  $x$  degrees. What is the next time that the angle between the hands will be  $x$  degrees? Round your answer to the nearest minute.",
+        "reference": "11:15"
+      },
+      "after": {
+        "problem": "An analog clock shows 10:10. When does the smaller angle between its hands next equal its current angle? Round to the nearest minute and give the time in h:mm format.",
+        "reference": {
+          "answer": "10:34",
+          "kind": "clock_time"
+        }
+      },
+      "reason": "The smaller angle is 115 degrees at 10:10. The initial signed separation is -245 degrees and increases at 5.5 degrees per minute. Its first subsequent separation with the same smaller angle is -115 degrees after 130/5.5 minutes, or 10:34 rounded. The old gold 11:15 is a later recurrence.",
+      "grading_note": "Represent the repaired time with the AS-VM clock_time comparator. Symbolic comparison treats 5:17 as equal to 10:34."
+    },
+    {
+      "before": {
+        "problem": "How many squares are shown in the drawing?",
+        "reference": "30"
+      },
+      "exclude": true,
+      "reason": "The source asks about an omitted drawing with no authoritative diagram available."
+    },
+    {
+      "before": {
+        "problem": "The diagram shows a shape made from ten squares of side-length \\(1 \\mathrm{~cm}\\), joined edge to edge. What is the length of its perimeter, in centimetres?\nA) 14\nB) 18\nC) 30\nD) 32\nE) 40",
+        "reference": "18"
+      },
+      "exclude": true,
+      "reason": "The frozen text omits the source polyomino diagram."
+    }
+  ]
+}

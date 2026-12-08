@@ -1,0 +1,61 @@
+{
+  "LICENSE.reinforce_ada": {
+    "modifications": [],
+    "source_path": "LICENSE",
+    "source_sha256": "d13899cd96d284a6d9f130dfcf19fb3ee5f7e3be3ec627cefa5ff9d9d6023136",
+    "vendored_sha256": "d13899cd96d284a6d9f130dfcf19fb3ee5f7e3be3ec627cefa5ff9d9d6023136"
+  },
+  "dependency_versions": {
+    "antlr4-python3-runtime": "4.9.3",
+    "latex2sympy2_extended": "1.11.0",
+    "math-verify": "0.9.0",
+    "sympy": "1.13.1"
+  },
+  "grader_v2.py": {
+    "modifications": [
+      "Import path changed to as_vm.vendor only.",
+      "Compare exact rational expressions without numerical rounding, including unevaluated factorials.",
+      "Preserve multiplication for numeric coefficients juxtaposed with a LaTeX binomial.",
+      "Check complete labeled mathematical pairs, calculator paths, and ordered rankings. Recognize audited incomplete forms.",
+      "Require the first labeled component to start at a line boundary, so negated captions cannot be mistaken for answers.",
+      "Dispatch the cake-allocation reference to an exact witness checker."
+    ],
+    "source_path": "tinker_cookbook/recipes/reinforce_ada/grader_v2.py",
+    "source_sha256": "d53722605d5789e02cd57995a8461c9d3406fe99fa041a0a999f5cb5612b5978",
+    "vendored_sha256": "aef111d0d99c843033224b89027bcde5eb731d23e0aa3a23bd97dbd12184ccd6"
+  },
+  "grader_v2_structured.py": {
+    "modifications": [
+      "Support exact sets of linear functions over the reals, including the zero function.",
+      "Parse the exact syntax and operations for calculator paths, rankings, and expression pairs.",
+      "Reject disjunctive answers for parser types that require all components in a single sequence.",
+      "Verify a four-child cake allocation by checking integer quarter units and conservation of cut pieces."
+    ],
+    "source_path": "tinker_cookbook/recipes/reinforce_ada/grader_v2_structured.py",
+    "source_sha256": "4b0363c2d850f07db2d3e95a35dfa7b650bc92c672578c85ee6c0dcf05f4ddc4",
+    "vendored_sha256": "c2cc409fa222d042cb5c3ee4ec5cd26d72b4c7118d849789735e8e1425482c3a"
+  },
+  "grader_version": "as_vm_v2.11",
+  "license": "Apache-2.0; see LICENSE.reinforce_ada",
+  "limitation": "Reference overrides cover audited subset only; other golds are source dataset references. No online judge is included.",
+  "local_uncommitted_audited_files": true,
+  "reference_repairs": {
+    "path": "as_vm/reference_repairs_v2_11.json",
+    "scope": "Audited exact prompt ID and original reference matches.",
+    "sha256": "67b1150608cfaafff65f4f70481ce65abed56a6f818628025ab907b3ffcdf54c"
+  },
+  "references_v2_8.json": {
+    "modifications": [],
+    "source_path": "configs/reinforce_ada_grader_v2_8_references.json",
+    "source_sha256": "c1d37ab6f259ca57d037a2b56f5f2ed5b1bbf3b44aa0771d55ded9f93450a7f5",
+    "vendored_sha256": "c1d37ab6f259ca57d037a2b56f5f2ed5b1bbf3b44aa0771d55ded9f93450a7f5"
+  },
+  "schema_version": 1,
+  "source_project": "reinforce-ada-tinker local audited study",
+  "upstream_commit": "f9cfbdf9caaa8fc1f2daf7724d214c6f958274a7",
+  "upstream_dependency_versions": {
+    "latex2sympy2_extended": "1.11.0",
+    "math-verify": "0.9.0",
+    "sympy": "1.14.0"
+  }
+}

@@ -1,0 +1,633 @@
+{
+  "0022121c697a4f7c461be064985a4b5e89b4a6d4de192a6314e146240b80158a": {
+    "original": "2\\frac{1}{4}",
+    "reason": "Giving each child 2.5 cakes takes 10 cakes. Only nine are available. The source question also contains an incorrect worked example and needs a separate dataset correction. Applied to the cleaned prompt with the same frozen source key. The cleaned question boxes the amount per child.",
+    "reference": {
+      "answer": "9/4",
+      "incorrect_forms": [
+        "Each child gets 2 whole cakes and 1 half-cake."
+      ]
+    }
+  },
+  "02510058d9432c37893a2fb6c9d3d0ea5cb51b8e5808d658ff72a95f0b09c504": {
+    "original": "\\sqrt{\\frac{\\sqrt{17}-1}{8}}",
+    "reason": "Restating the supplied lower bound does not determine the requested sine.",
+    "reference": {
+      "answer": "\\sqrt{\\frac{\\sqrt{17}-1}{8}}",
+      "incorrect_forms": [
+        "\\sin\\theta > \\frac{1}{2}"
+      ]
+    }
+  },
+  "0545dee824429099d2f4cc357bb8309d28661c225582350237cc612246bac89d": {
+    "original": "8",
+    "reason": "Exact integer count for the restored three-digit reversal problem.",
+    "reference": {
+      "answer": "8",
+      "kind": "number"
+    }
+  },
+  "09b99888a39e602cebb8754258dd4681e35b20263c1954a8d34a749a62260934": {
+    "original": "0,\\pi/2+k\\pi",
+    "reason": "Both equations force x=0 and cos(y)=0. Require the entire integer-indexed family.",
+    "reference": {
+      "answer": "0,\\pi/2+k\\pi",
+      "equivalent_forms": [
+        "\\{(0, \\frac{\\pi}{2} + n\\pi) \\mid n \\in \\mathbb{Z}\\}",
+        "\\{(0, \\frac{\\pi}{2} + k\\pi) \\mid k \\in \\mathbb{Z}\\}"
+      ],
+      "expression_labels": [
+        "(x,y)"
+      ],
+      "kind": "cosine_zero_pair"
+    }
+  },
+  "119e44da15e03db11aef08460aea3e34af04cab4d06e5b6b44db209ddea330c7": {
+    "original": "(2, 3, 5)",
+    "reason": "The cleaned statement specifies increasing distinct primes.",
+    "reference": {
+      "answer": "(2,3,5)",
+      "component_labels": [
+        "p",
+        "q",
+        "r"
+      ],
+      "kind": "ordered_tuple"
+    }
+  },
+  "13131bdce228664c89f2f3e71002aeae25fdf9805bf3ee6d590a932d3e3e571f": {
+    "original": "\\frac{\\sqrt{3}}{3}",
+    "reason": "The question asks for lambda. The audited left side is lambda.",
+    "reference": {
+      "answer": "\\frac{\\sqrt{3}}{3}",
+      "expression_labels": [
+        "\\lambda"
+      ]
+    }
+  },
+  "13359f0af2933c39148ac7ff35e9436b7e3d71a43e8253aabd7b0f43d85d9177": {
+    "original": "\\arccos \\frac{4}{5}",
+    "reason": "The requested minimum angle may be labeled theta.",
+    "reference": {
+      "answer": "\\arccos \\frac{4}{5}",
+      "expression_labels": [
+        "\\theta"
+      ]
+    }
+  },
+  "33d973cd77e0cdcbfec0931f058bf1c7dde661c2433fa2140007783ae1dd3843": {
+    "original": "\\left(\\frac{1}{2}, 1\\right)",
+    "reason": "The requested ordered components are a then b.",
+    "reference": {
+      "answer": "\\left(\\frac{1}{2}, 1\\right)",
+      "component_labels": [
+        "a",
+        "b"
+      ],
+      "kind": "ordered_tuple"
+    }
+  },
+  "3c87ecad2b4572c34be871dc966043757c2386b966f7457d0a5f9d0227f86d2b": {
+    "original": "\\frac{2021}{2020}",
+    "reason": "The omitted integer set has density 1/2021. Hence 1 - 1/alpha = 1/2021, so alpha is uniquely 2021/2020. Each listed family either contains a counterexample or consists of inadmissible values.",
+    "reference": {
+      "answer": "\\frac{2021}{2020}",
+      "incorrect_forms": [
+        "\\alpha = \\frac{p}{2021} \\text{ for } 1 \\leq p \\leq 2020",
+        "\\alpha \\in \\left\\{ \\frac{m + r}{n} \\mid m, n \\in \\mathbb{Z}_{\\geq 1}, r \\in \\{0, 1, \\dots, 2020\\} \\right\\}",
+        "\\alpha = \\frac{p}{2021}, \\text{ where } p \\in \\mathbb{Z}^+ \\text{ and } \\gcd(p, 2021) = 1",
+        "\\left\\{ \\alpha \\in \\mathbb{R} \\mid \\alpha = \\frac{a + 2021k}{2021}, \\text{ with } a \\in \\{0, 1, \\dots, 2020\\}, k \\in \\mathbb{Z}_{\\ge 0} \\right\\}",
+        "\\alpha \\in \\left( \\frac{r}{2021}, \\frac{r+1}{2021} \\right)"
+      ]
+    }
+  },
+  "4230e6803aed7165b11d088958bbacc8aa51bd02d3f3ae7a8fd3325189ae587e": {
+    "original": "1:4",
+    "reason": "The question explicitly asks for MO:OA in that order.",
+    "reference": {
+      "answer": "1:4",
+      "expression_labels": [
+        "MO:OA",
+        "MO\\colon OA"
+      ],
+      "kind": "ratio"
+    }
+  },
+  "49a9a6df6faefa95cd657e255b25343f73f88e2e4f01d564be6dd6d046368a51": {
+    "original": "n\\in{2020,2021}",
+    "reason": "Every listed range includes n=0. Direct substitution disproves n=0 under either binomial convention.",
+    "reference": {
+      "answer": "n\\in{2020,2021}",
+      "incorrect_forms": [
+        "n \\in \\{0, 1, 2, \\dots, 1010\\}",
+        "n = 0, 1, 2, \\dots, 2021",
+        "n \\in \\{0, 1, 2, \\ldots, 1011\\}"
+      ]
+    }
+  },
+  "5f643105a7319ce854d9e2163ee60819400b989044ccfde73397e5e08259bcab": {
+    "original": "\\frac{1}{8}",
+    "reason": "At fixed z the product cos(z)sin(y)sin(y+z) increases in y. Its min over y is sin(2z)^2/2 and max is cos(z)^2/2; optimizing over z in [pi/12,pi/6] gives min 1/8 and max (2+sqrt(3))/8.",
+    "reference": {
+      "answer": "(\\frac{2+\\sqrt3}{8}, \\frac18)",
+      "component_box_labels": [
+        [
+          "maximum",
+          "maximum value",
+          "max value"
+        ],
+        [
+          "minimum",
+          "minimum value",
+          "min value"
+        ]
+      ],
+      "component_labels": [
+        "max",
+        "min"
+      ],
+      "incorrect_forms": [
+        "0.0643",
+        "0",
+        "\\frac{\\sqrt{3} + 1}{8}"
+      ],
+      "kind": "expression_pair"
+    }
+  },
+  "6051415316e84bd0ee73993bd13dc62f1e4274cf516dad05a959a9c0d344bfc6": {
+    "original": {
+      "answer": "(1,1/2,1/3)",
+      "component_labels": [
+        "x",
+        "y",
+        "z"
+      ],
+      "expression_labels": [
+        "(x,y,z)"
+      ],
+      "incorrect_forms": [
+        "\\text{All real solutions form a set of infinitely many real triples } (x, y, z)",
+        "\\text{No real solutions}",
+        "\\text{Infinitely many real solutions}",
+        "\\text{An infinite family of real solutions}",
+        "\\text{a curve}",
+        "\\left\\{\n\\begin{aligned}\n5x + 8y + 9z &= 12 \\\\\nxy + yz + zx &= 1\n\\end{aligned}\n\\right.",
+        "(x, y, z) \\text{ such that } xy + yz + zx = 1 \\text{ and } 5x + 8y + 9z = 12",
+        "\\text{All real solutions } (x, y, z) \\text{ satisfy } -5x^2 - 8y^2 - 4xy + 12x + 12y = 9 \\text{ and } z = \\frac{12 - 5x - 8y}{9}",
+        "\\left(\n\\frac{12 - 8t - 9s}{5},\\; t,\\; s\n\\right),\\quad \\text{for all } t, s \\in \\mathbb{R}",
+        "\\text{All real solutions lie on the intersection of the plane } 5x + 8y + 9z = 12 \\text{ and the quadratic surface } xy + yz + zx = 1",
+        "\\text{The set of all real solutions is a curve in } \\mathbb{R}^3 \\text{ defined by the intersection of } xy + yz + zx = 1 \\text{ and } 5x + 8y + 9z = 12.",
+        "\\text{There are infinitely many real solutions.}"
+      ],
+      "kind": "ordered_tuple"
+    },
+    "reason": "The substituted quadratic is positive definite in x-1,y-1/2; there is exactly one solution.",
+    "reference": {
+      "answer": "(1,1/2,1/3)",
+      "component_labels": [
+        "x",
+        "y",
+        "z"
+      ],
+      "expression_labels": [
+        "(x,y,z)"
+      ],
+      "incorrect_forms": [
+        "\\text{All real solutions form a set of infinitely many real triples } (x, y, z)",
+        "\\text{No real solutions}",
+        "\\text{Infinitely many real solutions}",
+        "\\text{An infinite family of real solutions}",
+        "\\text{a curve}",
+        "\\left\\{\n\\begin{aligned}\n5x + 8y + 9z &= 12 \\\\\nxy + yz + zx &= 1\n\\end{aligned}\n\\right.",
+        "(x, y, z) \\text{ such that } xy + yz + zx = 1 \\text{ and } 5x + 8y + 9z = 12",
+        "\\text{All real solutions } (x, y, z) \\text{ satisfy } -5x^2 - 8y^2 - 4xy + 12x + 12y = 9 \\text{ and } z = \\frac{12 - 5x - 8y}{9}",
+        "\\left(\n\\frac{12 - 8t - 9s}{5},\\; t,\\; s\n\\right),\\quad \\text{for all } t, s \\in \\mathbb{R}",
+        "\\text{All real solutions lie on the intersection of the plane } 5x + 8y + 9z = 12 \\text{ and the quadratic surface } xy + yz + zx = 1",
+        "\\text{The set of all real solutions is a curve in } \\mathbb{R}^3 \\text{ defined by the intersection of } xy + yz + zx = 1 \\text{ and } 5x + 8y + 9z = 12.",
+        "\\text{There are infinitely many real solutions.}",
+        "\\text{The system has infinitely many real solutions.}",
+        "\\text{Infinitely many solutions}"
+      ],
+      "kind": "ordered_tuple"
+    }
+  },
+  "6073600bf8011803a21de2d8254de950e1603a2ce1a0f5e06897216a39e243b9": {
+    "original": "a_n = \\frac{\\pi}{24} + \\frac{\\pi}{48} \\left( -\\frac{1}{2} \\right)^{n-1}",
+    "reason": "The product of the two log arguments in the derivative is 2, giving f'(x)=-1/2 and f(x)=pi/16-x/2. The answer key evaluates the n-th term. An unevaluated iterate or repeated recurrence remains incomplete.",
+    "reference": {
+      "answer": "\\frac{\\pi}{24} + \\frac{\\pi}{48} \\left( -\\frac{1}{2} \\right)^{n-1}",
+      "expression_labels": [
+        "a_n"
+      ],
+      "incomplete_forms": [
+        "f^{(n)}(0)",
+        "f(a_{n-1})",
+        "f(f(\\cdots f(0) \\cdots))"
+      ],
+      "incorrect_forms": [
+        "\\frac{\\pi}{8} \\log_4 2^n",
+        "\\begin{cases} \\frac{\\pi}{8}, & \\text{if } n \\text{ is odd} \\\\ 0, & \\text{if } n \\text{ is even} \\end{cases}",
+        "f^{(n-1)}(0)"
+      ]
+    }
+  },
+  "61ab6df9dfd18d4fb7796c1d9d3d4a53533c44effd6e624d879e1d6d42a00638": {
+    "original": "3",
+    "reason": "The lengths are in centimeters. Compare only dimensionally matching quantities.",
+    "reference": {
+      "answer": "3",
+      "kind": "quantity",
+      "unit": "cm"
+    }
+  },
+  "74ab8ded7dfa0ac3144c5d215aa03053715e08821f08a9d9afaf6c3f97726046": {
+    "original": "11",
+    "reason": "The question asks for a legal sequence of actions, so the value 11 alone is insufficient.",
+    "reference": {
+      "answer": "1,4,7,10,30,33,11",
+      "incorrect_forms": [
+        "\\text{Add 3 four times}",
+        "\\text{It is not possible to reach 11 from 1 using the given operations.}"
+      ],
+      "kind": "calculator_path",
+      "path_operand": 3
+    }
+  },
+  "75987802848aeee079d11ba4ac18ee023317360b6316387cfb4f15f3772575fa": {
+    "original": "0",
+    "reason": "x=-2 is in the domain under either monotonicity convention, so zero is attained and the range cannot be empty. Applied to the cleaned prompt with the same frozen source key. The undefined-everywhere claim is false: at x=-2 the radicand is f(1)+f(-1)=0.",
+    "reference": {
+      "answer": "0",
+      "incorrect_forms": [
+        "\\text{Range of } g(x) = \\emptyset",
+        "\\text{The function } g(x) \\text{ is undefined for all real } x."
+      ]
+    }
+  },
+  "78a9f4fefdb604edd6c4fbbfc91810e0733162f1112e73899a07afb117d06ac2": {
+    "original": "D",
+    "reason": "Use the printed options to check that any supplied value agrees with its choice letter.",
+    "reference": {
+      "answer": "D",
+      "kind": "multiple_choice",
+      "options": {
+        "A": "k=8\\sqrt{3}",
+        "B": "0<k \\leqslant 12",
+        "C": "k \\geqslant 12",
+        "D": "0<k \\leqslant 12 \\text{ or } k=8\\sqrt{3}"
+      }
+    }
+  },
+  "7bce43d25b33580e6b3b44e91b872a10349262e026a4656bcf650194a828d982": {
+    "original": "N(x)=2n-2",
+    "reason": "The cleaned question requests the scalar total.",
+    "reference": {
+      "answer": "2n-2",
+      "expression_labels": [
+        "N",
+        "N(x)"
+      ]
+    }
+  },
+  "80dbc095372265209fad7bcf655b67f91e321ed37a573402330aa37f999ca480": {
+    "original": "C,B,E,D,A,F",
+    "reason": "Enumerating the 720 orders against the three prediction constraints gives the unique sequence C,B,E,D,A,F. Grade the order, or invert a full runner-to-rank assignment; symbolic commutation is invalid.",
+    "reference": {
+      "answer": "C,B,E,D,A,F",
+      "component_labels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "incorrect_forms": [
+        "\\begin{cases}\n\\text{Race results: } A=2, B=4, C=6, D=5, E=1, F=3 \\\\\n\\text{Correct predictions: } \\\\\n\\text{Prediction 1: } \\{1, 3, 6\\} \\\\\n\\text{Prediction 3: } \\{2\\} \\\\\n\\text{Prediction 2: } \\emptyset \\\\\n\\end{cases}",
+        "1, 3, 6, 2, 5, 4"
+      ],
+      "kind": "rank_permutation"
+    }
+  },
+  "81665164c85086dc421477dfe5ac33ab0b10e35b5c8709d511b3bdbc65e5d296": {
+    "original": "(b_{1},b_{2},b_{3})=(0,0,0)",
+    "reason": "Three components of the unique right-hand side.",
+    "reference": {
+      "answer": "(0,0,0)",
+      "component_labels": [
+        "b_1",
+        "b_2",
+        "b_3"
+      ],
+      "kind": "ordered_tuple"
+    }
+  },
+  "858c69358e050207af4c9c41ae395feb9c75ea609af761cdd5a1c6ab07ece723": {
+    "original": "2\\frac{1}{4}",
+    "reason": "Require an allocation witness in quarter-cake units. Leave six cakes whole and cut three into complementary pieces of sizes 1 and 3.",
+    "reference": {
+      "answer": "(4,4,1); (4,4,1); (4,4,1); (3,3,3)",
+      "kind": "cake_allocation"
+    }
+  },
+  "860cda46f768c449ab1a635ea61d145c634ed43a887715c5cfacfda5b2c05ca2": {
+    "original": "C",
+    "reason": "A werewolf at A or B forces one of A or B to be truthful and the other a liar, making C's statement inconsistent under both roles. Thus C is the werewolf, A and B are liars, and C's statement is true so C is a knight.",
+    "reference": {
+      "answer": "\\text{A and B are liars; C is a knight and the werewolf.}",
+      "equivalent_forms": [
+        "\\text{C is the werewolf, A and B are liars}",
+        "\\text{A is a liar, B is a liar, C is a knight and the werewolf}"
+      ],
+      "incomplete_forms": [
+        "C"
+      ],
+      "incorrect_forms": [
+        "\\begin{aligned}\n&\\text{A: liar} \\\\\n&\\text{B: knight} \\\\\n&\\text{C: liar}\n\\end{aligned}",
+        "\\begin{aligned}\n&\\text{A: Liar} \\\\\n&\\text{B: Werewolf} \\\\\n&\\text{C: Knight}\n\\end{aligned}",
+        "C \\text{ is the werewolf}, A \\text{ and } B \\text{ are knights}",
+        "\\begin{aligned}\n&\\text{A: Werewolf (liar)} \\\\\n&\\text{B: Liar} \\\\\n&\\text{C: Knight}\n\\end{aligned}",
+        "\\text{A is the werewolf and a liar}, \\quad\n\\text{B is a knight}, \\quad\n\\text{C is a liar}",
+        "\\text{A: Knight, B: Werewolf, C: Liar}",
+        "\\text{A is the werewolf, B is a liar, and C is a knight.}\n\\text{ or } \n\\text{B is the werewolf, A is a liar, and C is a knight.}"
+      ],
+      "kind": "audited_forms"
+    }
+  },
+  "88a6958eb04809c6f6183151c384e2846926edf0547ac406e065b69fd29b772a": {
+    "original": "\\frac{3}{4},\\frac{1}{4}",
+    "reason": "The question asks for the two product parities in order. The labeled or unlabeled pair must be complete.",
+    "reference": {
+      "answer": "\\frac{3}{4},\\frac{1}{4}",
+      "component_labels": [
+        "P(even)",
+        "P(odd)"
+      ],
+      "equivalent_forms": [
+        "\\text{Probability of even product: } \\frac{3}{4}, \\quad \\text{Probability of odd product: } \\frac{1}{4}",
+        "\\text{Probability product is even: } \\frac{3}{4}, \\text{ probability product is odd: } \\frac{1}{4}",
+        "\\frac{3}{4} \\text{ for even product, } \\frac{1}{4} \\text{ for odd product}"
+      ],
+      "kind": "ordered_tuple"
+    }
+  },
+  "9266095bc05170bd7bb132a2fffa144c59fa42ec56b293cd801e121ce71c5217": {
+    "original": "a_{1}+a_{2}+\\ldots+a_{k}",
+    "reason": "Counting by number of failing grades gives the unweighted sum of all a_i.",
+    "reference": {
+      "answer": "a_{1}+a_{2}+\\ldots+a_{k}",
+      "equivalent_forms": [
+        "\\sum_{i=1}^{k} a_i",
+        "\\sum_{j=1}^{k} a_j"
+      ],
+      "expression_labels": [
+        "\\text{Total number of twos}"
+      ]
+    }
+  },
+  "a593278015b907a1dbba68cb07e9dce671e246531415a1ec3cbd7347c99dea38": {
+    "original": "Yes",
+    "reason": "An explicit denial of the existence claim has the same verdict as the answer No.",
+    "reference": {
+      "answer": "Yes",
+      "incorrect_forms": [
+        "\\text{No, a quadrilateral cannot be cut into 7 equal triangles.}"
+      ]
+    }
+  },
+  "a7dbc62eb95fafbbd23ba20ec394cee7707a92c010cbca6d44d610d50946b476": {
+    "original": "f(x)=x",
+    "reason": "The complete solution set is the zero and identity functions. The source gold omits zero. The candidate allows arbitrary slopes k; only 0 and 1 solve the functional equation.",
+    "reference": {
+      "answer": "f(x)=0; f(x)=x",
+      "component_labels": [
+        "f",
+        "R"
+      ],
+      "incorrect_forms": [
+        "f(x) = 0 \\text{ or } f(x) = kx \\text{ for some } k \\in \\mathbb{R}"
+      ],
+      "kind": "linear_function_set"
+    }
+  },
+  "ab02388757b4872493b6946f94505bbdc58f6b053d0f4155d720ba1d4c13cc53": {
+    "original": "2,6,12",
+    "reason": "Each candidate explicitly includes 24. Its good divisors are 1,2,3 and it has 8 divisors, so 24 fails.",
+    "reference": {
+      "answer": "2,6,12",
+      "incorrect_forms": [
+        "6, 12, 24, 30, 48, 60, \\ldots",
+        "n \\in \\{6, 12, 24, 30, \\dots\\}",
+        "2, 6, 12, 24, 36, \\dots"
+      ]
+    }
+  },
+  "ab2103d24d38fd3bd824c66f7993b56a4ab159d5aa2109e2457e76fcc81d60ab": {
+    "original": "16",
+    "reason": "The drilled solid has volume of a sphere of radius sqrt(20^2-12^2)=16, not approximately 15.45.",
+    "reference": {
+      "answer": "16",
+      "incorrect_forms": [
+        "R \\approx 15.45"
+      ]
+    }
+  },
+  "b7c8a7ede1dfb2856183ce931cc7724200495ae96abf8897c9f0e8ef72aa831b": {
+    "original": "\\frac{8}{5}",
+    "reason": "The area converges to 8/5 by summing the geometric increments (ratio 4/9). Both of the listed limit claims are false regardless of the answer to part one. Applied to the cleaned prompt with the same frozen source key. Scope the limit label to the only requested component.",
+    "reference": {
+      "answer": "\\frac{8}{5}",
+      "expression_labels": [
+        "\\lim_{n\\to\\infty} S_n"
+      ],
+      "incorrect_forms": [
+        "\\lim_{n \\to \\infty} S_n = \\infty",
+        "\\lim_{n \\to \\infty} S_n = 1"
+      ]
+    }
+  },
+  "bc93c6f4ed8c3d65ca528175f8e95bd4fec16cfb17ce2e65060fb25341f5a662": {
+    "original": "\\sqrt{3},2\\sqrt{3}",
+    "reason": "The two chord lengths are unequal, sqrt(3) and 2 sqrt(3). Reflection about the radial line through A interchanges their labels.",
+    "reference": {
+      "answer": "\\sqrt{3},2\\sqrt{3}",
+      "component_labels": [
+        "BD",
+        "CD"
+      ],
+      "kind": "unordered_expression_pair"
+    }
+  },
+  "c33e60453d244e26320e466e033fe263b5423ee7c07a17220f3fb0a73c8bad06": {
+    "original": "a^2 + b^2 + c^2 \\ge 3(a + b + c)",
+    "reason": "The equality components are all zero and all permutations of (1,1,-1). From the constraint the inequality is sum(a_i^2) + 3abc >= 0. For abc<0 use AM-GM and |abc|<=1; its equality conditions give the three permutations. The verifier checks the answer set.",
+    "reference": {
+      "answer": "{(0,0,0),(1,1,-1),(1,-1,1),(-1,1,1)}",
+      "equivalent_forms": [
+        "\\text{Equality holds when } a = b = c = 0 \\text{ or } a = b = 1, c = -1 \\text{ or any permutation of these.}",
+        "a = b = c = 0 \\text{ or } a = b = 1, c = -1 \\text{ or any permutation of } a = 1, b = 1, c = -1"
+      ],
+      "incomplete_forms": [
+        "a^2 + b^2 + c^2 \\ge 3(a + b + c)",
+        "a = b = 1, c = -1"
+      ],
+      "incorrect_forms": [
+        "\\text{Equality holds when } (a, b, c) \\in \\{(1, 1, -1), (1, -1, 1), (-1, 1, 1)\\}",
+        "\\text{Equality holds when } a = b = c = 0"
+      ],
+      "kind": "finite_set"
+    }
+  },
+  "c471ef2d7548a9d990fe23255f4379cd270044eb7a38b6fc824ec1266dfe1ef8": {
+    "original": "0",
+    "reason": "x=-2 is in the domain under either monotonicity convention, so zero is attained and the range cannot be empty.",
+    "reference": {
+      "answer": "0",
+      "incorrect_forms": [
+        "\\text{Range of } g(x) = \\emptyset"
+      ]
+    }
+  },
+  "c49ecbbe0a3832eb372bce068e050c826ef227f1402ccdf396d400e032b52dc8": {
+    "original": "42",
+    "reason": "The answer is an angle expressed in degrees and may carry the question's label alpha.",
+    "reference": {
+      "answer": "42",
+      "expression_labels": [
+        "\\alpha"
+      ]
+    }
+  },
+  "c4bb34520c2264fd9f4b18d8fc1283751af98d3c6a877a9544fcc2dc3e5d916e": {
+    "original": "2\\frac{1}{4}",
+    "reason": "Giving each child 2.5 cakes takes 10 cakes. Only nine are available. The source question also contains an incorrect worked example and needs a separate dataset correction.",
+    "reference": {
+      "answer": "2\\frac{1}{4}",
+      "incorrect_forms": [
+        "Each child gets 2 whole cakes and 1 half-cake."
+      ]
+    }
+  },
+  "caedf7b89e510bf9584bf3aa3a359db576dc0b8930890350fb37f9a03f30cc13": {
+    "original": {
+      "answer": "(6,8,12)",
+      "component_labels": [
+        "t_1",
+        "t_2",
+        "t_3"
+      ],
+      "equivalent_forms": [
+        "\\text{First machine: } 6 \\text{ minutes}, \\\\ \\text{Second machine: } 8 \\text{ minutes}, \\\\ \\text{Third machine: } 12 \\text{ minutes}",
+        "t_1 = 6 \\text{ minutes},\\quad t_2 = 8 \\text{ minutes},\\quad t_3 = 12 \\text{ minutes}",
+        "\\text{First machine: } 6 \\text{ minutes}, \\quad \\text{Second machine: } 8 \\text{ minutes}, \\quad \\text{Third machine: } 12 \\text{ minutes}",
+        "6\\text{ minutes},\\ 8\\text{ minutes},\\ 12\\text{ minutes}"
+      ],
+      "incorrect_forms": [
+        "4 \\text{ minutes}, 6 \\text{ minutes}, 8 \\text{ minutes}",
+        "\\text{First machine: } \\frac{2 + 2\\sqrt{10}}{3} \\text{ minutes} \\\\ \\text{Second machine: } \\frac{8 + 2\\sqrt{10}}{3} \\text{ minutes} \\\\ \\text{Third machine: } \\frac{4 + 4\\sqrt{10}}{3} \\text{ minutes}",
+        "\\text{First machine: } 7.43 \\text{ minutes}, \\text{ Second machine: } 9.43 \\text{ minutes}, \\text{ Third machine: } 14.86 \\text{ minutes}"
+      ],
+      "kind": "ordered_tuple"
+    },
+    "reason": "Audited complete machine-time tuple aliases with explicit minutes and fixed component order. The unique positive duration triple is 6,8,12 minutes: 1/t + 1/(t+2) + 1/(2t) = 3/8. Each typed tuple shown differs from it.",
+    "reference": {
+      "answer": "(6,8,12)",
+      "component_labels": [
+        "t_1",
+        "t_2",
+        "t_3"
+      ],
+      "equivalent_forms": [
+        "\\text{First machine: } 6 \\text{ minutes}, \\\\ \\text{Second machine: } 8 \\text{ minutes}, \\\\ \\text{Third machine: } 12 \\text{ minutes}",
+        "t_1 = 6 \\text{ minutes},\\quad t_2 = 8 \\text{ minutes},\\quad t_3 = 12 \\text{ minutes}",
+        "\\text{First machine: } 6 \\text{ minutes}, \\quad \\text{Second machine: } 8 \\text{ minutes}, \\quad \\text{Third machine: } 12 \\text{ minutes}",
+        "6\\text{ minutes},\\ 8\\text{ minutes},\\ 12\\text{ minutes}",
+        "T_1 = 6 \\text{ minutes}, \\quad T_2 = 8 \\text{ minutes}, \\quad T_3 = 12 \\text{ minutes}",
+        "\\text{Machine 1: } 6 \\text{ minutes}, \\text{ Machine 2: } 8 \\text{ minutes}, \\text{ Machine 3: } 12 \\text{ minutes}"
+      ],
+      "incorrect_forms": [
+        "4 \\text{ minutes}, 6 \\text{ minutes}, 8 \\text{ minutes}",
+        "\\text{First machine: } \\frac{2 + 2\\sqrt{10}}{3} \\text{ minutes} \\\\ \\text{Second machine: } \\frac{8 + 2\\sqrt{10}}{3} \\text{ minutes} \\\\ \\text{Third machine: } \\frac{4 + 4\\sqrt{10}}{3} \\text{ minutes}",
+        "\\text{First machine: } 7.43 \\text{ minutes}, \\text{ Second machine: } 9.43 \\text{ minutes}, \\text{ Third machine: } 14.86 \\text{ minutes}",
+        "\\text{Machine 1: } 5.25 \\text{ min}, \\text{ Machine 2: } 7.25 \\text{ min}, \\text{ Machine 3: } 10.5 \\text{ min}",
+        "\\text{Machine 1: } 5.52\\text{ minutes},\\quad \\text{Machine 2: } 7.52\\text{ minutes},\\quad \\text{Machine 3: } 11.05\\text{ minutes}",
+        "t_1 \\approx 4.52, \\, t_2 \\approx 6.52, \\, t_3 \\approx 9.03"
+      ],
+      "kind": "ordered_tuple"
+    }
+  },
+  "d9252767013a4c2afac6583f918c05a67af9666b774c3727f694fdf07b161b82": {
+    "original": "\\frac{1}{2}",
+    "reason": "Only the requested sine can be the left side of the final assignment.",
+    "reference": {
+      "answer": "\\frac{1}{2}",
+      "expression_labels": [
+        "\\sin(\\angle ACB)",
+        "\\sin\\angle ACB"
+      ]
+    }
+  },
+  "deab60b5184dde77fc83fdfda5e19ce74a7348ed527074e89fda5809463bb7c3": {
+    "original": "a_n = \\frac{\\pi}{24} + \\frac{\\pi}{48} \\left( -\\frac{1}{2} \\right)^{n-1}",
+    "reason": "The product of the two log arguments in the derivative is 2, giving f'(x)=-1/2 and f(x)=pi/16-x/2. The answer key evaluates the n-th term. An unevaluated iterate or repeated recurrence remains incomplete. Applied to the cleaned prompt with the same frozen source key. The zero sequence fails at n=1, where a_1=pi/16.",
+    "reference": {
+      "answer": "\\frac{\\pi}{24} + \\frac{\\pi}{48} \\left( -\\frac{1}{2} \\right)^{n-1}",
+      "expression_labels": [
+        "a_n"
+      ],
+      "incomplete_forms": [
+        "f^{(n)}(0)",
+        "f(a_{n-1})",
+        "f(f(\\cdots f(0) \\cdots))"
+      ],
+      "incorrect_forms": [
+        "\\frac{\\pi}{8} \\log_4 2^n",
+        "\\begin{cases} \\frac{\\pi}{8}, & \\text{if } n \\text{ is odd} \\\\ 0, & \\text{if } n \\text{ is even} \\end{cases}",
+        "f^{(n-1)}(0)",
+        "0 \\text{ for all } n \\geq 1",
+        "0 \\text{ for all } n \\ge 1"
+      ]
+    }
+  },
+  "e13fb46ad83f4069c10af2e2ab85a75f35acca5b6bcc445d5b1bb8c60b270508": {
+    "original": "\\frac{30! \\cdot 1989!}{2020!}",
+    "reason": "The question asks for f(1990,31); only that indexed left side may wrap the answer.",
+    "reference": {
+      "answer": "\\frac{30! \\cdot 1989!}{2020!}",
+      "expression_labels": [
+        "f(1990,31)"
+      ]
+    }
+  },
+  "e8a395f0af628d003d8d32dab346c9cca315424963479274299c844a61dee267": {
+    "original": "a_{n}=\\frac{2^{n}+2\\cdot(-1)^{n}}{3}",
+    "reason": "The proposed piecewise formula gives zero when n=2. Two jumps A-B-A and A-C-A are valid.",
+    "reference": {
+      "answer": "a_{n}=\\frac{2^{n}+2\\cdot(-1)^{n}}{3}",
+      "incorrect_forms": [
+        "a_n = \\begin{cases}\n0 & \\text{if } n \\text{ is even} \\\\\n2 \\cdot 3^{(n-2)/2} & \\text{if } n \\text{ is odd}\n\\end{cases}"
+      ]
+    }
+  },
+  "f5ac8e27d909287fabd5a3a442b7e5928df5e8709e242d438e5e624a1aa2132f": {
+    "original": "\\frac{8}{5}",
+    "reason": "The area converges to 8/5 by summing the geometric increments (ratio 4/9). Both of the listed limit claims are false regardless of the answer to part one.",
+    "reference": {
+      "answer": "\\frac{8}{5}",
+      "incorrect_forms": [
+        "\\lim_{n \\to \\infty} S_n = \\infty",
+        "\\lim_{n \\to \\infty} S_n = 1"
+      ]
+    }
+  },
+  "fa932584616f4347aca30e551e58e71d350fd6fcd435cd135ca37666435a977e": {
+    "original": "(p^2,p^2,p^2)",
+    "reason": "The candidate claims the whole family (4k,6k,12k). At k=1, 4 is not divisible by the product of the superdivisors 3*6.",
+    "reference": {
+      "answer": "(p^2,p^2,p^2)",
+      "incorrect_forms": [
+        "(4k, 6k, 12k) \\text{ for } k \\in \\mathbb{Z}^+"
+      ]
+    }
+  }
+}

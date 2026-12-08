@@ -1,0 +1,61 @@
+{
+  "09b99888a39e602cebb8754258dd4681e35b20263c1954a8d34a749a62260934": {
+    "original": "0,\\pi/2+k\\pi",
+    "reason": "The two archived integer-indexed families are the even and odd members of the already-audited cosine-zero family. The second equation forces cosine of y to vanish, then the first forces x=0.",
+    "additional_equivalent_forms": [
+      "(0, \\frac{\\pi}{2} + 2k\\pi) \\text{ or } (0, \\frac{3\\pi}{2} + 2k\\pi) \\text{ for integer } k"
+    ]
+  },
+  "101ea09febd1d3baa9cc756148ad5827036af7ac2393cb2bab5d75b3e8c0800c": {
+    "original": "20;16",
+    "reason": "Joining along the short sides gives 8 by 2 cm and perimeter 20 cm. Joining along the long sides gives 4 by 4 cm and perimeter 16 cm. The archived boxed answer includes both possibilities.",
+    "reference": {
+      "answer": "20;16",
+      "equivalent_forms": [
+        "20 \\text{ cm or } 16 \\text{ cm}"
+      ]
+    }
+  },
+  "78ec21a6b317482366fb90b69370cd441092adb67a0ae5f08045c26903496928": {
+    "original": "5",
+    "reason": "A speed of 3.6 km/h is 1 m/s. In 30 seconds the pedestrian travels 30 m, finishing 5 m past the 20 m approach and 5 m crosswalk. This is a length in meters. The previous symbolic reference rejected a correct boxed 5 meters.",
+    "reference": {
+      "answer": "5",
+      "kind": "quantity",
+      "unit": "m"
+    }
+  },
+  "860cda46f768c449ab1a635ea61d145c634ed43a887715c5cfacfda5b2c05ca2": {
+    "original": "C",
+    "reason": "Both archived forms explicitly state all four roles in the prior audit. A and B are liars, while C is both the werewolf and a knight.",
+    "additional_equivalent_forms": [
+      "C \\text{ is a knight and the werewolf, A is a liar, B is a liar}",
+      "A \\text{ is a liar, B is a liar, C is a knight, and C is the werewolf}",
+      "A \\text{ is a liar}, B \\text{ is a liar}, C \\text{ is a knight (werewolf)}"
+    ]
+  },
+  "9266095bc05170bd7bb132a2fffa144c59fa42ec56b293cd801e121ce71c5217": {
+    "original": "a_{1}+a_{2}+\\ldots+a_{k}",
+    "reason": "Writing one more consecutive term before the ellipsis does not change the unweighted sum. Each student contributes one to each threshold they reach.",
+    "additional_equivalent_forms": [
+      "a_1 + a_2 + a_3 + \\cdots + a_k"
+    ]
+  },
+  "a7dbc62eb95fafbbd23ba20ec394cee7707a92c010cbca6d44d610d50946b476": {
+    "original": "f(x)=x",
+    "reason": "The previously audited complete solution set consists of the zero and identity functions. Listing their two right-hand sides in the final box denotes exactly those functions.",
+    "additional_equivalent_forms": [
+      "0 \\text{ and } x"
+    ]
+  },
+  "aaa5a7f6bc687c4c5c68780aece4c531878d60bbb90f44b776e0a019c8c6507e": {
+    "original": "42",
+    "reason": "The closed perimeter is 420 meters. Consecutive trees of the same species are 10 meters apart, so there are 42 of each species, with the peach trees interleaved. The archived boxed answer gives both counts.",
+    "reference": {
+      "answer": "42",
+      "equivalent_forms": [
+        "42 \\text{ willow trees and } 42 \\text{ peach trees}"
+      ]
+    }
+  }
+}

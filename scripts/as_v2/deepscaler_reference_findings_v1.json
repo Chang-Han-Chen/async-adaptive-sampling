@@ -1,0 +1,953 @@
+{
+  "grader_version": "as_vm_v2.11-deepscaler-20261202-r1",
+  "audit_sha256": "f83a34016c40e98553a7149429c5aa95fd5b4b86399f36fea1d925c00026daa8",
+  "counts": {
+    "heldout_hard": {
+      "correct": 128
+    },
+    "train_pending_priors": {
+      "correct": 9753,
+      "invalid_reference": 114,
+      "missing_final": 1,
+      "unresolved": 2
+    }
+  },
+  "findings": [
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 9,
+      "question_sha256": "68663ef61a38b8817352595802159d925d4c3b28525f49e5cd3fb5bb64ac1d17",
+      "gold": "83\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 216,
+      "question_sha256": "e2458fc57fda59a33b6746da2117c28489e1245f787374e72ea9c6be2be31ea3",
+      "gold": " \\$ 5",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 596,
+      "question_sha256": "0343f44f5b578d223f44673200d5cd6f2d6c42cacea3c2e1d1a33fe0aa181eaa",
+      "gold": "\\$30",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 621,
+      "question_sha256": "fa1a1bb183c30c5a14311179f7821d580db5896285d9e5bb01cc46ec7278b769",
+      "gold": "\\$675",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 665,
+      "question_sha256": "90f0be9560334c58a1177eae2f12ff21a39050c399c73b744a76780b9ea8bbda",
+      "gold": "35\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 813,
+      "question_sha256": "6b0e7ba7018d60cf3cb1f4f8469a450eb10fa1b938b5580ac1616611c7c36361",
+      "gold": "\\$ 4.80",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 834,
+      "question_sha256": "c1d92b1f3f853fc366615c4e84ee1fed21e49fffec213e3c39f67cefa534d0f6",
+      "gold": "40\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 879,
+      "question_sha256": "f635ba501e23ddaa1bffe874d948b9591e9d6dd96d0bb5f800b66c9f903359fe",
+      "gold": "28\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 977,
+      "question_sha256": "aaceb54fc9110e55469eabd76d1120f85a22bb873ada7f3aefe465d21d86437d",
+      "gold": "\\$65",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 1013,
+      "question_sha256": "894f75616b64c53f62e3c011caf0b9a31e0bf82e4976e2daeddc739f501be4c3",
+      "gold": "f(x) = x \\text{ or } f(x) = -x",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 1030,
+      "question_sha256": "0e9eae858b3d8e1db56e581e28f49dd07a03517da5228f3076a2d7cea5a22d88",
+      "gold": "12\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 1103,
+      "question_sha256": "7082e166b19b22dfc1c1c58c5c705108c40408d044969d4aba759426b29da0ad",
+      "gold": "78\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 1203,
+      "question_sha256": "f0687379ffe3bd163fbce909b109095d91fbb9b637be2bf17527a7908894eada",
+      "gold": "26.67\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 1278,
+      "question_sha256": "41100d44d1119961d052cc1b2e66e171b2356b2180bf153217474db231c158ac",
+      "gold": "\\frac{1}{21,000}",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 1439,
+      "question_sha256": "fb8889bcd174c95dbc0b43dc024a25ef9c35e1fe3757f3c4250533d4ef2c917f",
+      "gold": "4.8\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 1514,
+      "question_sha256": "43c75c96d4799d5a46aa58b9a58a74c0eb6692565de8bd965329984676c4b272",
+      "gold": "75\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 1519,
+      "question_sha256": "c838fd1c60b752896c50429091a083ffff779dbd0539f0163770c81e90f84e47",
+      "gold": "f(x) = 0 \\text{ and } f(x) = x.",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 1645,
+      "question_sha256": "ad0e5f30af13aec5b3460370e922e4e558976912aaa4a72e83dded9a0a1128b7",
+      "gold": "16.67\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 1667,
+      "question_sha256": "ad0e5f30af13aec5b3460370e922e4e558976912aaa4a72e83dded9a0a1128b7",
+      "gold": "16.67\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 1690,
+      "question_sha256": "116915329094d65cf7b09656ca10cc1d824061bb72328db33b4258e58def97df",
+      "gold": "25\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 1876,
+      "question_sha256": "ad0e5f30af13aec5b3460370e922e4e558976912aaa4a72e83dded9a0a1128b7",
+      "gold": "16.67\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 1940,
+      "question_sha256": "a820d275b757791f580eeb858c4d7b6ebb7bb8d1e81c896126887a10d4a4d3fb",
+      "gold": "\\$121.68",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 1992,
+      "question_sha256": "31aa80fef243794646a9a942fdf4c9497134a8eed117d06e7ab4046c02cc6a91",
+      "gold": "12\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 2015,
+      "question_sha256": "35e1726f685c51acc535af1a74b0c6763794b55b5e81a9a797c1652435028de5",
+      "gold": "16.67\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 2021,
+      "question_sha256": "57c29c96a65333269cbdfd01831232412393f23d7c5d90ae4f5b43f7a7e75d2a",
+      "gold": "18\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 2024,
+      "question_sha256": "7ce9ce7e0bd4ad7e07d9706af157c944f620cf9584cb40081ba1a33b0f2620c6",
+      "gold": "17\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 2064,
+      "question_sha256": "d47dd8476a70362ce4f358684d64e32c138b07579928f601defc8ae61cb7ac9b",
+      "gold": "f(x) = 0 \\text{ and } f(x) = x",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 2069,
+      "question_sha256": "86ed1a10f29c247727c28fe5199401761138a6b100c396f48bde4d6874aa1559",
+      "gold": "f(x) = 0 \\text{ and } f(x) = x^2",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 2187,
+      "question_sha256": "35e1726f685c51acc535af1a74b0c6763794b55b5e81a9a797c1652435028de5",
+      "gold": "16.67\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 2268,
+      "question_sha256": "14e6ea29dda5218a4239425f3987e87c4651791acf8774e6aa7ab99a2e0907a8",
+      "gold": "25\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 2315,
+      "question_sha256": "35e1726f685c51acc535af1a74b0c6763794b55b5e81a9a797c1652435028de5",
+      "gold": "16.67\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 2357,
+      "question_sha256": "a3a812a3140d5922e6e31d46b37aa858afacf9ab362d40de7aeb04aed4167e09",
+      "gold": "27.325\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 2518,
+      "question_sha256": "feb6ab31d6ae2cc2677bb3425180c42f575dd7a12ac5e27a1f8afdd1b92892f6",
+      "gold": "65.31\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 2601,
+      "question_sha256": "e5d05197a64316fe807158a6c6c08f23053363c03df1d8c332c46e122a243889",
+      "gold": "73.33\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 2646,
+      "question_sha256": "69c19c8aae9fc130e8c0009c9a219ac631e5e8a03dcf31eabfd5aa5358bae5b2",
+      "gold": "\\$ 251.60",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 2665,
+      "question_sha256": "b13a969382450ac727b7cc4ff1318aba69adecb8e806dece55ebe53265a30326",
+      "gold": "-13.9375\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 2797,
+      "question_sha256": "a2143b2136533e37537e98e168b690ab7df28cd51c39cdf654df3fe3fa23b890",
+      "gold": "\\$1.65",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 2893,
+      "question_sha256": "8cff63e2d747debee10ea9547d225938ca70b584fac76dc746372b4dc3a33b56",
+      "gold": "12.5\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 2926,
+      "question_sha256": "ba3e9c0fb8c0591ac2c4286c2bac67a534395d0806f40e67e2a45b4edffbb132",
+      "gold": "\\$16.56",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 2955,
+      "question_sha256": "f1d643fce1e7ae3a421ca84622d7ab993d620992e2af6d21e76a7252c6e2ab3a",
+      "gold": "96\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 3005,
+      "question_sha256": "a7a245f21be468bae645f0f19a41988722784878e61be4b876303da5ce5f71df",
+      "gold": "11:00",
+      "status": "unresolved",
+      "reason": "comparison_error"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 3159,
+      "question_sha256": "3680c9d690d3b428c64b1263ac6093e46332d3d3e80f3a5a5aae24ef83264879",
+      "gold": "76.17\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 3205,
+      "question_sha256": "4f5a01221f2a1e9dda4b1f6a83235fd8824b7b28a1fdc4f9ac65f76a1e5a0f90",
+      "gold": "6.4\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 3289,
+      "question_sha256": "b12456556e30eec3a7a09d5c740d2a179f68514f6ddc9402f95be58146a6aed3",
+      "gold": "10\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 3334,
+      "question_sha256": "b86522019c36187dc3c6426947040b5d0b2b98aaab456a34b4a70828ca239e0f",
+      "gold": "20\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 3408,
+      "question_sha256": "ac504ddc40e81f9086bfc598eab039d0e0ffa93d6e1ad03120f63f5612345f35",
+      "gold": "10\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 3418,
+      "question_sha256": "57fc030496303ee162450b138d7cd3200318aac1e3436f58b0880b4dcd4fd9b1",
+      "gold": "21.21\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 3449,
+      "question_sha256": "d1b96bd6307a3a1bae6b4601b1aac661600bd40eb9488de63a644bde4370c630",
+      "gold": "1.5\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 3821,
+      "question_sha256": "ce73cd49cdec5a2fe3159485bfa685a899f787d2374e9d6ac8c187d502344f1e",
+      "gold": "6.22\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 4059,
+      "question_sha256": "cb9ebaad3527f62075a5c3ff09e46890bc0918f1227aaa309b9e528ea9b9275d",
+      "gold": "\\$53.00",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 4088,
+      "question_sha256": "5aa3a0b3f956d89dcf243bff86aa77ad9d1e9fa299bf08038085791cefd80eec",
+      "gold": "f(x) = x - 1 \\text{ or } f(x) = -x - 1.",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 4092,
+      "question_sha256": "dfb45fe8b7a1f314ec8edfcc10309603c268eaf88f6a4d596b6ab3ce064cc964",
+      "gold": "20\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 4205,
+      "question_sha256": "824cd7d37b73623bba10129c9637faa31db13b4534c413aeb3408fa57827286c",
+      "gold": "4.17\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 4218,
+      "question_sha256": "6ea309a0bc002b2604a69260f0b5c8c284ad0fd165d387691cb5b372db8bb7ad",
+      "gold": "8.7\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 4683,
+      "question_sha256": "0468ad76a308dc6ba685258a45113533685634a30805583ddf4f842e5acbe280",
+      "gold": "36\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 4794,
+      "question_sha256": "77bdf13af3b0da4ec7e3e2e2290f383e3e3702c347adbe06c5705baa99e28ed8",
+      "gold": "26.5625\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 4900,
+      "question_sha256": "b1a7ea103629a3985a561f8ed3df6733bc99e9960fd066230eeda81712f79a55",
+      "gold": "53.85\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 5246,
+      "question_sha256": "83d24c43603e10bd6098307b96f55177f1b6e2d6cda203b6d648a9c7d24c3b4c",
+      "gold": "n \\equiv 0,2(\\bmod 6)",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 5268,
+      "question_sha256": "060d6893f941f1b4ff8d8a19aa90f0ff4eace35176b9507bb92bc1ae1abb441f",
+      "gold": "3,-\\frac{3}{2}+\\frac{3i\\sqrt{3}}{2},-\\frac{3}{2}-\\frac{3i\\sqrt{3}}{2",
+      "status": "missing_final",
+      "reason": "malformed_final_box"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 5931,
+      "question_sha256": "e7732ea75f3058018b4de77c24e2d706fd51ebc1916fa5da7ac2f56b6cb7f162",
+      "gold": "40\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 5932,
+      "question_sha256": "5e8b26cda824f1081864840c78a214ffaed69ff4fa893c351a511281bb05d312",
+      "gold": "9 \\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 6191,
+      "question_sha256": "b56aea3b895f6d4a80d8d6b4efda3cb054fb0037f665e3d7915179eae610a76c",
+      "gold": "42.857\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 6211,
+      "question_sha256": "88a897a86e10108b6b879d79eb288a4e4d1dcf767d1d790f476093826e39076b",
+      "gold": "4.8\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 6329,
+      "question_sha256": "46815cd2d1849ef2ef5a8dce650fbaf01812bc8dc7bee71ee3764c3968c2b2e7",
+      "gold": "39.52\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 6357,
+      "question_sha256": "088199d268a9522f10ff219b0b9e64c4ded701ec777958826125443459f3728c",
+      "gold": "\\$23{,}000",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 6531,
+      "question_sha256": "1c571f04dbadb0acebebe6e548af854e7abe181b9072389a6f628d2cc05f5342",
+      "gold": "67.\\overline{3}",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 6632,
+      "question_sha256": "26fd946c8edbe867f09fe7939372642fc5a1aacdd45b642446cb700f92786e88",
+      "gold": "61.11\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 6698,
+      "question_sha256": "bd3da7d595353f35fc35c4b57f4e5252979fb964ec0d95645686e4c53c553766",
+      "gold": "05\\!:\\!00",
+      "status": "unresolved",
+      "reason": "comparison_error"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 6764,
+      "question_sha256": "9fa8915105285ae719371f8ff41cb5071ea92e4e7e1bea75f971a98c86acebb3",
+      "gold": "\\$1,\\!657",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 6789,
+      "question_sha256": "51950a517d5887a8bff05163148eee0ec3b9673bb094925e80faf6f43db2dadd",
+      "gold": "20\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 6891,
+      "question_sha256": "da1e3edae8f2d4b02feb47b5c98bab1631e50ee9cae329697be6a4467d45753a",
+      "gold": "18.75\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 6914,
+      "question_sha256": "b489c0f2c31149aac36758e5141e87f578d271d43287f853f19a36daa8394e2f",
+      "gold": "20\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 6919,
+      "question_sha256": "beffb9b1b4ea0e232f1691778da49655339ab0af17eb404836bad8178c6e3cd7",
+      "gold": "11.1\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 7209,
+      "question_sha256": "2fa27c4ccf50380020e75460110890d3e9f0f12f0e7a517de58166ad9b2d930e",
+      "gold": "20\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 7217,
+      "question_sha256": "10b1619bd70232bad6e92754fca13e9b6e85020ce0f60cb9b88ffe3f9a4afe17",
+      "gold": "30^\\circ.",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 7237,
+      "question_sha256": "70189b12cc205f77e28b494f14098bd312d21af54deabc3dd6bc0a7c40c57216",
+      "gold": "36\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 7587,
+      "question_sha256": "6da494b3b6b10c57317f8f14f83e7435112fcae18269eea887b8b824d4eec30d",
+      "gold": "1\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 7594,
+      "question_sha256": "d38f60731857177f11f706e9bc2cd593c1b91a2ce5a2eca38af652f08e6f1895",
+      "gold": "20\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 7756,
+      "question_sha256": "9d0f63673c02975d9113d8834189d19f1dec581eca321fc55becb2cb2453a94c",
+      "gold": "20\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 7805,
+      "question_sha256": "e2dbc4d07fb34e3c85b73fec00d000d0fc9104bcccbb7c2d59559550bb591dd4",
+      "gold": "$20",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 7824,
+      "question_sha256": "40af3b037d0418a6c553e29a2854089dc687794a35b5b586e5e381763e4371c0",
+      "gold": "6\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 7855,
+      "question_sha256": "ec209e730e7061d4c8ef4e966b73bb549a99f99918ababe76149de022b7c0118",
+      "gold": "99\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 7872,
+      "question_sha256": "72b5ba516f91481078fbefc7997b1933e4dce813944c94c65b32eec95b318517",
+      "gold": "\\frac{4\\sqrt{3} - 3}{13} \\times 100\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 8079,
+      "question_sha256": "210a2907c9adb9ce6a162ac3b5ff975f3c3f4531d3509e832053a84a64034b51",
+      "gold": "$13",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 8090,
+      "question_sha256": "0ad308a30386d4367fef9b25ffee20566c27b6ffc346ff746479548fec12934e",
+      "gold": "$-5 \\le x \\le 1$ or $3 \\le x \\le 9$",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 8155,
+      "question_sha256": "34d3b36d1c41910066ed6681c639b2d3e572a221fd3b55ee4a84c1f4a1ecb9aa",
+      "gold": "",
+      "status": "invalid_reference",
+      "reason": "invalid_reference_schema"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 8184,
+      "question_sha256": "67e04366509271ca280204ad04b7e20636a0293305d4983019e61451a7fd3127",
+      "gold": "3\\mid n",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 8203,
+      "question_sha256": "f9b3fda36c231f3bf67db69d56b48529300cd343a3540eae212e0a145d035d10",
+      "gold": "$x \\le -2$ or $x \\ge 3$",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 8251,
+      "question_sha256": "8270a636557a1be3c538048ddd44b594a8a4ab11974cb36772874c5eba74c290",
+      "gold": "42.857\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 8258,
+      "question_sha256": "dbbf5c79e2333788db99f996daff77d6a2b0ca779e68948aacc164d745151a2f",
+      "gold": "\\frac{3(\\sqrt{3} - 1)}{6} \\times 100\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 8359,
+      "question_sha256": "594ca8b6a964fc1cfab6d1f414005f43b5955b1035a073a1693ae1b69c583424",
+      "gold": "14\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 8574,
+      "question_sha256": "762910f512c32c5a8e0da3374fa0838a062e41791f30fbacee01d3b0a290d8b2",
+      "gold": "25\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 8642,
+      "question_sha256": "036320605ed6c0a0de1d3124003fc16deca7e67596399972ed4847462c04b77f",
+      "gold": "$782",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 8658,
+      "question_sha256": "ab6ab6716125e1ec48d4a1f6d824cb9260d919ccab8dbfee6dd1ef2f0657b1f1",
+      "gold": "$x = -\\frac{1}{2} (\\sqrt6 \\pm \\sqrt 2)$",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 8678,
+      "question_sha256": "12ed5e08a410236130fc28f8d218ed774116aad1227e59ae07309418b024bdc7",
+      "gold": "$782",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 8759,
+      "question_sha256": "9d0593678f00bdf436db30c07c2001f80d9c6ddc90cf6e1d8057ee95ce94ed07",
+      "gold": "$\\left(i+j+\\frac{ij}{100}\\right)\\%$",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 8921,
+      "question_sha256": "bb579a1a28995fc8eacdc384ec1ef22b49c32fa172b8a59012d24f451cb25c52",
+      "gold": "(0,0)； (-588,784)； (588,784)",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 8937,
+      "question_sha256": "2faa19cec8ba48899a24b93e0fbe42e8aa0b9291ed6fea1c4468d05f105777f4",
+      "gold": "{r=\\frac{a+1}a,a\\leq1010}",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 8960,
+      "question_sha256": "a5316c3206e6293fcda300b2a03437c3a9b14f1feb4d79e88b47dedb7eca04c8",
+      "gold": "-$$\\frac {7}{9}$$",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 9014,
+      "question_sha256": "60a0d4a658053e79fd862ae1befad67f19b8dd765da5ee44bfb651093e201610",
+      "gold": "\\$\\dfrac23 \\approx \\$0.67",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 9121,
+      "question_sha256": "59d03d06d68b721455c63e7affe649d401cc186e87e57cf8d3e8b73e7b95a1fe",
+      "gold": "67\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 9140,
+      "question_sha256": "240f90d3d3e9fee2a01b9e60da9137d3c0fe37ea9da01f3892c811dfef13d7e1",
+      "gold": "25\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 9146,
+      "question_sha256": "ac0cb69041a35e7fc41080ea307baa4f972d5bd0cb52b2535a0823dfeeb7c000",
+      "gold": "\\begin{pmatrix} -1 & 0 \\\\ 0 & -1 \\end{pmatrix}.",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 9203,
+      "question_sha256": "e00d5e613b33cb4071a0c58c2ec6fc17d30839ce07859f7e9acb85a371641c4e",
+      "gold": "1.08\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 9235,
+      "question_sha256": "86b6d3b20ecfd28185cbfb19a26e753ae644538ec5cc6a6299fa1f348141f881",
+      "gold": "39\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 9462,
+      "question_sha256": "943da5f09a564f3299ffdac7fcd4983525dc6631abce6cde535507a4e5511339",
+      "gold": "$1.11",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 9498,
+      "question_sha256": "e8d71f7c9e1545cefac38b55f83ec07adeb361b41d2be71d5f3b72608ec230d7",
+      "gold": "614.519...",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 9702,
+      "question_sha256": "0089417d6fc4dc89bc89a7ce85d7f099eafff4ddea596c758311e1ca2264602b",
+      "gold": "$30",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 9731,
+      "question_sha256": "8828d5b0378208d1a2579052e1d889ec29ed1b0a651fb31b1f618561f920bff6",
+      "gold": "\\frac{1}{419,512,480}",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 9757,
+      "question_sha256": "948c303cab03591f4c7d518b0b4bd9cb93efae81783b5c72a9d4ef9c99d1e844",
+      "gold": "$5:21\\textsc{pm}$",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 9849,
+      "question_sha256": "9702b4918904454fd9a4fae1b78a65db422742ef6972598faad05c74440e6e75",
+      "gold": "(30,92) \\text{ OR } (92,30)",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 9883,
+      "question_sha256": "53ea680688013c975ff16434b0e88ca60eb594f2d7d89b271601de5cda64aa1c",
+      "gold": "$\\left | a \\right |  = \\left | b \\right |$",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 9885,
+      "question_sha256": "472f0a3468862bb5fab266469ab6c8c62117964d4c070fdfaac0004efd64afbe",
+      "gold": "\\[\n\\left( \\frac{1}{2} \\left(3p(p-1) \\pm \\sqrt{4(p(p-1)+1)^3 - 27(p(p-1))^2} \\right), 3p(p-1) - \\frac{1}{2} \\left(3p(p-1) \\pm \\sqrt{4(p(p-1)+1)^3 - 27(p(p-1))^2} \\right) \\right)\n\\]",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 9894,
+      "question_sha256": "a626dc24f52a9b82fb9b01f20e73c2afc15f29f573f6bee69f2c97879a59d514",
+      "gold": "$y=(1+\\sqrt{2}) x$ and $y=(1-\\sqrt{2}) x$",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 9937,
+      "question_sha256": "62bb7cb67c8aad4210fb7cf52ad7a06ea477e4a49fd0331c4ce025f92ed9513b",
+      "gold": "124\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 9953,
+      "question_sha256": "024f55a34152d91d7d9f1e3e89f66c595c18fd620c84763c69282a25582be9ea",
+      "gold": "$30",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    },
+    {
+      "split": "train_pending_priors",
+      "source_row_index": 9983,
+      "question_sha256": "0c675d1fda6b00ad4bdd49e41917a8e51dd6796e56056853efa5ef3243dfbcb6",
+      "gold": "50\\%",
+      "status": "invalid_reference",
+      "reason": "unparseable_gold"
+    }
+  ]
+}
