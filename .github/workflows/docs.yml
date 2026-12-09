@@ -1,12 +1,6 @@
 name: Docs
 on:
-  push:
-    branches:
-      - master
-      - main
-      - benchmark
   pull_request:
-  merge_group:
 permissions:
   contents: write
   pull-requests: write
@@ -101,31 +95,3 @@ jobs:
               repo: context.repo.repo,
               body: comment
             });
-  deploy:
-    name: Deploy
-    if: github.event_name == 'push' || github.event_name == 'merge_group'
-    runs-on: ubuntu-latest
-    defaults:
-      run:
-        shell: bash -euo pipefail {0}
-    steps:
-      - uses: actions/checkout@v4
-      - name: Configure Git Credentials
-        run: |
-          git config user.name github-actions[bot]
-          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
-      - uses: astral-sh/setup-uv@v5
-        with:
-          enable-cache: true
-      - uses: actions/setup-python@v5
-        with:
-          python-version: 3.x
-      - run: echo "cache_id=$(date --utc '+%V')" >> $GITHUB_ENV
-      - uses: actions/cache@v4
-        with:
-          key: mkdocs-material-${{ env.cache_id }}
-          path: .cache
-          restore-keys: |
-            mkdocs-material-
-      - run: uv sync --group dev --no-install-project
-      - run: uv run mkdocs gh-deploy --force
