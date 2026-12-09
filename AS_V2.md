@@ -1,9 +1,9 @@
-# AS-v2: budgeted adaptive sampling for async GRPO
+# Method details for budgeted adaptive sampling
 
 This repo is a fork of the Never Give Up (NGU) codebase (itself a fork of AI2's open-instruct). It adds:
 
-- **AS-v2**, a sampler that retries hard prompts using a pass-rate prior, holds their rollouts until a second success
-  arrives, and trains each prompt as one pooled, zero-sum contrast group.
+- **Prior-guided retries.** The sampler holds visits based on a pass-rate estimate and trains on a zero-sum
+  contrast from the eligible pool once a second success arrives.
 - **Score centering (SC) and regularized score centering (RSC)** in the loss, so pooled rollouts from older policy
   versions can be trained on.
 - A **compute meter** for every method, so arms are compared at equal compute.
@@ -70,7 +70,7 @@ and `q` the rollout's probability of inclusion in the training subset. The updat
   sampler's remaining mass is spread over the tail in proportion to the learner's probabilities, which reduces every
   term to a weighted sum over the top-k tokens. On-policy the term is exactly zero (tested).
 - **RSC** (`--rsc_beta 0.01`) adds the reverse-KL pull toward the sampler with a ratio cap of 2.
-  In an AS-v2 pool, `q` is the fraction kept among rollouts with the same outcome. For example, retaining
+  In a pooled group, `q` is the fraction kept among rollouts with the same outcome. For example, retaining
   2 of 2 successes and 6 of 14 failures gives KL coefficients of `β` and `(14/6)β` respectively.
   With the fixed denominator, the expected KL gradient over subset selection equals the full trainable pool's
   KL gradient. The reward and centering terms already account for selection through `A`.
@@ -89,15 +89,15 @@ and `q` the rollout's probability of inclusion in the training subset. The updat
 |---|---|---|
 | `grpo` | active sampling, no retries | TIS + SC |
 | `ngu` | NGU, p = 0.875, pending attempts merged if dispatched within 16 policy versions | TIS + SC + KL |
-| `asv2` (ours) | hold to 2 successes, pooled, cap 0.02, τ | TIS + SC + KL |
+| `asv2` (Ours, subsampling + retries) | hold to 2 successes, pooled, cap 0.02, τ | TIS + SC + KL |
 | `asv2_t1` | as `asv2` but trains at the first success | TIS + SC + KL |
 | `grpo_plain` (control) | active sampling | TIS only (NGU's original loss) |
-| subsampling only (control) | `--as_v2 --as_target_successes 1 --as_cap 1.0 --as_cap_max 1.0`: no retries, so GRPO's rule plus the training subset | TIS + SC (no `--rsc_beta`) |
+| Ours (subsampling only) | subsamples each mixed visit with `--as_v2 --as_target_successes 1 --as_cap_min 1.0 --as_cap 1.0 --as_cap_max 1.0` | TIS + SC (no `--rsc_beta`) |
 
 The baseline `grpo` has no held visits (its only staleness is the async lag of ≤ 4 steps), so it gets SC without the
 KL penalty. As a result the comparison of `grpo` with `ngu` or `asv2` changes the loss as well as the sampler; a
 `grpo` run with the KL term (`--rsc_beta 0.01`) is the missing control. The no-retry subsampling control shares the
-TIS and score-centering terms with `grpo` and uses AS-v2's contrast coefficients and fixed loss denominator.
+TIS and score-centering terms with `grpo` and uses our contrast coefficients and fixed loss denominator.
 The GSM8K control (`grpo_plain` vs `grpo` vs `grpo_rsc`) checks
 that SC and the KL term do not change plain GRPO much.
 
@@ -142,11 +142,11 @@ that SC and the KL term do not change plain GRPO much.
 - Age is measured between a prompt's own visits (policy versions at dispatch). A rollout's staleness when it is
   trained is that plus the newest visit's async lag, so up to about 20 versions with the default settings.
 - A paused prompt from an earlier epoch can be resumed while the same prompt is also fresh in the new epoch.
-- Use `grpo_fast.py` for `--as_v2` and `--score_centering`. Its learner requires a fixed loss denominator (AS-v2),
+- Use `grpo_fast.py` for `--as_v2` and `--score_centering`. Its learner requires a fixed loss denominator when subsampling,
   one epoch and one minibatch per rollout batch; a loaded reference policy requires `--beta 0`.
 - The cost meter counts generated response tokens plus three times trained response tokens. It excludes prompt
   prefill, evaluation, padding, top-k logging overhead and GPU idle time. Report elapsed time and GPU-hours with it.
-- Held visits (with their top-k arrays) are part of the sampler state, so checkpoints of AS-v2 and NGU runs are
+- Held visits (with their top-k arrays) are part of the sampler state, so checkpoints of our retry runs and NGU runs are
   larger than before.
 - The per-token zero sum is not exact when failures and successes differ in length
   (`as/token_weighted_advantage_sum`).
